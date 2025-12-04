@@ -1,0 +1,8 @@
+{
+  "name": "The Soul In Frames",
+  "description": "Cinema is the ultimate addiction. Discover your next high, analyze the substances, and feed your cinephilia.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
